@@ -1,5 +1,5 @@
-# Steps to compile MediaServer for Ingeninc Chip A Series chipset.
+# Steps to compile MediaServer for Ingenic A Series chipset.
 
 ## git clone repository
 
-### Install gcc and g++ as suggested at Readme file.
+### Install cross compiler gcc and g++ of Ingenic Board.
